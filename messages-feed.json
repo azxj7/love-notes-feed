@@ -1,6 +1,10 @@
 {
  "nextMeet": null,
- "pin": null,
+ "pin": {
+  "text": "I love you baby! Wash up and I'm so proud of you and to be yours",
+  "date": "2026-12-17",
+  "until": "2026-12-18T01:00:00Z"
+ },
  "messages": [
   {
    "type": "exchange",
